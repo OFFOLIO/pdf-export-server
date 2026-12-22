@@ -1,9 +1,7 @@
 name: Build, Package, Release (build-pdf-export-server-prep.yaml)
 description: Build and release a Docker image for AMD64 architecture without semantic release.
 'on':
-  release:
-    types:
-      - created
+  # No release trigger: a GitHub (pre-)release on any commit would deploy that commit to this environment.
   push:
     branches:
       - main
